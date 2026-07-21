@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="text" id="entry" value = Hello>
+    <button onclick="sensor()">Click Me</button>
+
+    <p id="paragragh"></p>
+</body>
+</html>
+<script>
+
+    //replace
+    let mySentence = 'i am=M Beginning to love JS'
+    mySentence = mySentence.replace('i am=M Beginning', 'I am beginning');
+
+    console.log(mySentence);
+
+    //multiple use string method at ago
+    let myFood = 'i like food'
+    myFood = myFood.toLocaleUpperCase() .trim() .replace('i', 'I') .replace('like','Love')
+    console.log(myFood);
+
+    //charAt(it takes in index to show index alphebsts))    
+    
+    //charCodeid[0]
+
+    //indexOf: it gives the first of first value. if a value is return there is a validtaion that the search sist
+
+    //concat
+    let start = 'what is'
+    let end = 'this?'
+
+    let final = start.concat(' ', end , '.And so?')
+    console.log(final);
+    
+
+    //startWith
+    let string1 = 'Love is the best thing in this World'
+    console.log(string1.startsWith('love'));
+    console.log(string1.startsWith('Love is the best'));
+    
+    //endsWith
+    console.log(string1.endsWith('World'));
+
+    //search: similar to indexOf, 
+
+    //repeat
+    let password = 'wisdom123'
+    let passwordHide = '*'.repeat(password.length);
+    console.log(passwordHide);
+    
+
+    //Explanation on DOM
+    let input = document.getElementsByName
+    
+    let pTag = document.getElementById('paragraph')
+
+    let input1= document.getElementById('entry')
+    input1.value ='JS is interesting';
+    console.log(input1);
+    
+    pTag.innerHTML = 'I love JS';
+    console.log(pTag);
+    
+    function sensor(){
+        pTag.innerHTML = inputTag.value.trim();
+        
+    }
+    
+
+
+    
+
+</script>

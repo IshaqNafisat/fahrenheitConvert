@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Courier New', monospace;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#1a1a2e;
+}
+
+/* Calculator body */
+.calc-wrap{
+    width:300px;
+    background:#2b2b40;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.5);
+}
+
+/* Screen area holding both inputs + result */
+.screen{
+    background:#0f3d2e;
+    border-radius:12px;
+    padding:16px;
+    margin-bottom:18px;
+    box-shadow:inset 0 2px 6px rgba(0,0,0,.5);
+}
+
+.screen input{
+    width:100%;
+    background:transparent;
+    border:none;
+    outline:none;
+    color:#baffc9;
+    font-family:'Courier New', monospace;
+    font-size:22px;
+    text-align:right;
+    padding:6px 4px;
+    border-bottom:1px solid rgba(186,255,201,.15);
+}
+
+.screen input::placeholder{
+    color:rgba(186,255,201,.35);
+}
+
+.screen input:last-of-type{
+    border-bottom:none;
+}
+
+/* Result display */
+#total{
+    background:transparent;
+    color:#ffffff;
+    font-size:30px;
+    text-align:right;
+    padding:10px 4px 2px;
+    min-height:40px;
+    letter-spacing:1px;
+    word-wrap:break-word;
+}
+
+/* Button pad — 4 keys in a row like a calculator's operator column */
+.keys{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:10px;
+}
+
+.keys button{
+    padding:18px 0;
+    font-size:20px;
+    font-weight:bold;
+    border:none;
+    border-radius:10px;
+    background:#ff9f43;
+    color:#1a1a2e;
+    cursor:pointer;
+    transition:.15s;
+    box-shadow:0 4px 0 #c9781f;
+}
+
+.keys button:hover{
+    background:#ffb46b;
+}
+
+.keys button:active{
+    transform:translateY(3px);
+    box-shadow:0 1px 0 #c9781f;
+}
+
+/* Mobile */
+@media(max-width:340px){
+    .calc-wrap{
+        width:92%;
+    }
+    .keys button{
+        font-size:18px;
+        padding:14px 0;
+    }
+}

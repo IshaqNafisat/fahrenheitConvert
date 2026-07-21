@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="Assign2.css"> -->
+</head>
+<body>
+    <div id="calc-wrap">
+        <div id="screen">
+            <input type="text" id="firstNum">
+            <input type="text" id="secondNum">
+            <div id="total">
+
+            </div>
+        </div>
+        <div id="keys">
+                <button onclick="add()">+</button>
+                <button onclick="sub()">-</button>
+                <button onclick="multiply()">*</button>
+                <button onclick="divide()">/</button>
+        </div>        
+    </div>
+
+</body>
+</html>
+<script>
+
+    let firstNum = document.getElementById('firstNum')
+    let secondNum = document.getElementById('secondNum')
+    let total = document.getElementById('total')
+
+    
+    function add(){
+        firstEntry = +firstNum.value;
+        secondEntry = +secondNum.value;
+        total.innerHTML = firstEntry + secondEntry
+
+    }
+    function sub(){
+        firstEntry = +firstNum.value;
+        secondEntry = +secondNum.value;
+        total.innerHTML = firstEntry - secondEntry
+
+    }
+    function multiply(){
+        firstEntry = +firstNum.value;
+        secondEntry = +secondNum.value;
+        total.innerHTML = firstEntry * secondEntry
+
+    }
+    function divide(){
+        firstEntry = +firstNum.value;
+        secondEntry = +secondNum.value;
+        total.innerHTML = firstEntry / secondEntry
+
+    }
+
+</script>

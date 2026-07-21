@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="entry">
+
+    <button onclick="sensorWords()">Click here</button>
+
+    <p id="paragraph"></p>
+
+</body>
+</html>
+<script>
+    let words = ['fuck', 'mumu', 'ugly', 'fat', 'thief', 'stupid']
+    
+
+    let inputTag = document.getElementById('entry')
+    let pTag = document.getElementById('paragraph')
+
+    function sensorWords(){
+        //pTag.innerHTML = inputTag.value.trim()
+
+        let say = inputTag.value.trim()
+
+        let saying = say.split(' ');
+
+        let check = saying.map(function(w){
+            if (words.includes(saying.toLowerCase())){
+                return '*****'
+            } else {
+                return w
+            }
+        });
+        
+        pTag.innerHTML = check.join('');
+    }
+
+
+</script>

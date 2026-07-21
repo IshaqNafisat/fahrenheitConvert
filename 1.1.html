@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+    //string Method: toUpperCase, it makes a new copy and doesnt temper with the original content
+    let course = 'javascrtipt'
+    console.log(course.length);
+    
+    console.log(course);
+
+    course.toUpperCase();
+    newString = course.toUpperCase();
+    console.log(newString);
+    console.log(course);
+
+
+    
+    //includes: is used to check if a substring is included in a string. and it return a boolean
+    //substring: a part of a value
+    
+    let doesStringIncludePython = course.includes('python')
+    console.log(doesStringIncludePython);
+
+    let doesStringIncludeJ = course.includes('J')
+    console.log(doesStringIncludeJ);
+    
+    //subStr: start index plus the value length
+    let newCourse = course.substr(0,4)
+    console.log(newCourse);
+
+    //class work
+    let value = 'Javascript'  //Script
+    value = value.substr(4, value.length)
+    console.log(value);
+
+    value = value[0].toUpperCase() + value.substr(1, value.length);
+    console.log(value);
+    
+    //substring : it takes the start index and end index plus 1. where substring and slice has the same function.
+    let value1 = 'Javascript'
+    let newValue1 = value.substring(0, 4)
+    let newValue2 = value.substring(5, 11)
+   // console.log(newValue1, newValue2);
+
+
+    //split: it helps to break a value, and convert string to array, it mostly return an array.
+    let value1Array = value1.split('s')
+    console.log(value1Array);
+
+    
+    let numbers = '20 + 35'
+    let numberArr = numbers.split('+')
+    console.log(numberArr);
+    
+    //convert the string to number
+    let addUp = +numberArr[0] + +numberArr[1]
+    console.log(addUp);
+    
+
+    //type casting: to convert string to number
+    //using number constructor: Number(total)
+    //using parseInt: parseInt(total)
+    //using the plus sign: +total
+
+
+    //Assignment
+    //read on String Method
+    
+
+    
+    
+
+</script>

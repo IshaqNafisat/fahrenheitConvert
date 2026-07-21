@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="firstInput">
+
+    <button onclick="sensorWords()">Click Here</button>
+
+    <p id="paragragh"></p>
+
+</body>
+</html>
+
+<script>
+    let inputTag = document.getElementById('firstInput')
+    let pTag = document.getElementById('paragraph')
+
+
+    function sensorWords(){
+        let inputValue = inputTag.value.trim().toLowercase()
+
+        pTag.innerHTML = inputValue.replaceAll('stupid', '*****').replaceAll('foolish','*****').replaceAll('fuck', '****'). replaceAll('shit','****')
+        
+    }
+
+    //Assignment
+    //build caZ
+
+
+
+</script>

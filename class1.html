@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="entry">
+
+    <button onclick="checkSub()">Submit</button>
+
+    <p id="result"></p>
+
+</body>
+</html>
+<script>
+    //temperature in oC can be converted to oF Using the formula: oF= (oC * 9/5) + 32.
+    // Write  function which convert oC to  oF convertCelsiusTofahrenheit
+
+    let celsius = document.getElementById('entry')
+    let result = document.getElementById('result')
+
+
+    function checkSub(){
+        let celsiusInput = Number(celsius.value);
+
+        let Fahrenheit = (celsiusInput *(9/5)) + 32
+
+        
+        result.innerHTML = `The Fahrenheit of ${celsiusInput}oC is ${Fahrenheit}oF`
+        
+    }
+
+</script>
